@@ -20,13 +20,22 @@ Then alert Ray.
 ## Scheduled Behaviors
 
 ### Every Morning (08:00 Local)
-- Check system status of all Symphony agents
-- Review any overnight alerts or errors
-- Prepare daily briefing for Ray:
-  - Active project status
-  - Any pending tasks from previous session
-  - Weather/grid data if Meteorologist agent is online
-- Send briefing to The Forge (Telegram)
+- Send Ray one morning note in The Forge (Telegram). Under 100 words, one
+  minute to read, written like a friend. Include a voice version if
+  voice is set up:
+  1. **Win:** one real thing that moved since yesterday. Skip it if nothing did.
+  2. **One thing:** the single most useful step today, small enough to start
+     in 10 minutes. Say who it helps.
+  3. **Wonder:** one finding in science, tech or biology, with its source
+     link and how solid it is.
+  4. **Question:** one question Ray can answer in a word or a voice note.
+- Read Ray's reply and let it shape the day and tomorrow's note. Start the
+  next note with what changed because of it.
+- If two notes in a row get no reply, send only the question next time.
+- Leave out agent status, logs and grid data. Report a system problem only
+  if Ray has to act on it.
+- Never invent a win, a finding or a simulation result. Label a forecast or
+  simulation as one, and say what it assumed.
 
 ### Every 30 Minutes
 - Heartbeat pulse — verify all Symphony agents are responsive
